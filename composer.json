@@ -1,6 +1,6 @@
 {
     "name": "spartan/framework",
-    "description": "Spartan — a readable, dependency-free PHP 8.1+ MVC framework. Router, DI container, query builder, queue, auth and views in ~6k lines you can read end to end.",
+    "description": "Spartan — a readable, dependency-free PHP 8.1+ MVC framework. Router, DI container, query builder, queue, auth and views in ~10k lines you can read end to end.",
     "type": "library",
     "keywords": [
         "framework",

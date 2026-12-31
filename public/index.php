@@ -68,9 +68,11 @@ $config['base_path'] ??= dirname(__DIR__);
 // Instantiate App
 $app = new Application($config);
 
+// Security headers (CSP default-src 'self', X-Frame-Options, nosniff) on every response.
 // CSRF verification for every state-changing request (POST/PUT/PATCH/DELETE).
 // Exclude stateless endpoints with $app->router->excludeCsrf('/api/*').
 $app->router->setGlobalMiddlewares([
+    \Spartan\Middlewares\SecurityHeadersMiddleware::class,
     \Spartan\Middlewares\CsrfMiddleware::class,
 ]);
 

@@ -7,6 +7,9 @@ namespace App\Models;
 use Spartan\Model;
 use PDOException;
 
+/**
+ * @property int|string|null $id
+ */
 class User extends Model
 {
     use \Spartan\Traits\HasAuthorization;

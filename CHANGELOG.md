@@ -74,8 +74,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   Copilot and other agents), `CLAUDE.md` (imports it), `.github/copilot-instructions.md`,
   and verified topic guides in `docs/ai/` — database, HTTP, views, auth
   (login / registration / logout / roles / gates), validation, services.
-  `tests/Unit/AgentDocsTest.php` fails if the docs name a framework method that
-  does not exist, and runs the documented recipes.
 - AI guides for JSON APIs (token auth, CORS, JSON errors), third-party Composer
   packages (policy: built-in first, user approval, wrap in a service), testing,
   and deployment (production checklist, Nginx/Apache, cron, custom CLI

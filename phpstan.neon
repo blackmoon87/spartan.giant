@@ -2,6 +2,7 @@ parameters:
     level: 5
     paths:
         - framework/src
+        - src
     excludePaths:
         analyseAndScan:
             - framework/src/CacheDrivers/RedisCacheDriver.php
