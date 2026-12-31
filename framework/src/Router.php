@@ -209,6 +209,11 @@ class Router
         $path   = $this->request->getPath();
         $method = $this->request->getMethod();
 
+        // HEAD is answered by the GET route (RFC 9110); PHP drops the body.
+        if ($method === 'HEAD') {
+            $method = 'GET';
+        }
+
         $routeData = $this->routes[$method][$path] ?? false;
         $params    = [];
         $routePath = $path;

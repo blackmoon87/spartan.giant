@@ -42,6 +42,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- `Router`: a `HEAD` request is answered by the matching `GET` route instead
+  of a 404, so uptime monitors and health checks that send `HEAD` work.
 - `QueryBuilder`: `first()`, `count()`, `exists()` and the count query inside
   `paginate()` now close their cursor. Statements are cached and reused, and
   one left mid-result kept its SQLite read lock (or WAL snapshot) for the rest
